@@ -5,3 +5,4 @@ Install PyQtGraph, with the following command:
 ```bash
 sudo -H pip install pyqtgraph
 ```
+RQT-plot shall automatically detect PyQtGraph as the default visualization library.
